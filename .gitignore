@@ -1,0 +1,14 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# HoneyDot runtime state
+.honeydot/
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
